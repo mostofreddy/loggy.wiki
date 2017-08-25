@@ -1,3 +1,3 @@
 [[Home]]
 
-* [Instalación](https://github.com/mostofreddy/resty-json-api-error/wiki/Instalacion)
+* [Instalación](https://github.com/mostofreddy/loggy/wiki/Instalacion)

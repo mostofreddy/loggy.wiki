@@ -4,8 +4,6 @@
 | \Resty\Loggy\Handler | File | Escribe el log en un archivo físico |
 | \Resty\Loggy\Handler | Dummy | No escribe en ningún lado |
 
-
-
 Screen
 ------
 
@@ -20,14 +18,6 @@ $logger = Logger::get("mychannel", [$handlerScreen]);
 
 File
 ------
-
-### Configuración
-
-| Parametro | Descripción |
-|---|---|
-| \Resty\Loggy\Handler | Screen | Escribe el log en pantalla |
-| \Resty\Loggy\Handler | File | Escribe el log en un archivo físico |
-| \Resty\Loggy\Handler | Dummy | No escribe en ningún lado |
 
 ```
 use Resty\Loggy\Logger;

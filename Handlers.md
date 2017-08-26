@@ -1,5 +1,5 @@
 | Namespace | Class | Descripción |
-|---|---|---|---|---|
+|---|---|---|
 | \Resty\Loggy\Handler | Screen | Escribe el log en pantalla |
 | \Resty\Loggy\Handler | File | Escribe el log en un archivo físico |
 | \Resty\Loggy\Handler | Dummy | No escribe en ningún lado |

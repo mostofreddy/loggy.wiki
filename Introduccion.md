@@ -14,6 +14,17 @@ Features
 * UID para identificar todos los logs de un request
 * Channels para diferenciar mensajes
 
+Instalación
+-----------
+
+```
+{
+    "require": {
+        "mostofreddy/loggy": "1.1.*"
+    }
+}
+```
+
 Handlers
 --------
 

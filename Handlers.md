@@ -80,6 +80,8 @@ $logger = Logger::get("mychannel", [$handlerScreen]);
 Dummy
 ------
 
+__Ejemplo__
+
 ```
 use Resty\Loggy\Logger;
 use Resty\Loggy\Handler\Dummy;

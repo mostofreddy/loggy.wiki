@@ -20,7 +20,7 @@ Instalación
 ```
 {
     "require": {
-        "mostofreddy/loggy": "1.1.*"
+        "mostofreddy/loggy": "2.0.*"
     }
 }
 ```
